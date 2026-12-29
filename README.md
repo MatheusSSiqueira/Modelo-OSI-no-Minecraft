@@ -217,5 +217,12 @@ Prints diretos do chat no **Gemini Notebook (NotebookLM)** demonstrando as cita�
 │   └── evidencia-chat-camada-7.png
 ├── docs/
 │   └── respostas-notebooklm.pdf
+├── LICENSE
 └── README.md
 ```
+
+---
+
+## 📄 Licença
+
+Este projeto está licenciado sob a **Licença MIT** — veja o arquivo [LICENSE](LICENSE) para mais detalhes.
