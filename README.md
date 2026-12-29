@@ -10,7 +10,7 @@
 
 🔗 **Acesse o Notebook Compartilhado:**
 - **Link direto:** [Abrir no Gemini Notebook (NotebookLM)](https://notebook.google.com/notebook/93fb9f9f-68ae-4f21-be9e-0a6df9b3b9d2)
-- **Link curto:** https://notebooklm.link.google/aEnXxGf0Dztb
+- **Mapa Mental:** https://notebooklm.link.google/aEnXxGf0Dztb
 
 ---
 
