@@ -187,6 +187,20 @@ Na engenharia de Redstone, essa camada equivale aos **mecanismos** e interfaces 
 
 ---
 
+## 💬 Evidências do Chat com Citações
+
+Prints diretos do chat no **Gemini Notebook (NotebookLM)** demonstrando as citações clicáveis vinculadas às **16 fontes** carregadas no notebook e a fidelidade rigorosa às fontes (recusando mecânicas não documentadas):
+
+### Camada 6 — Apresentação (citações + aviso de fidelidade às fontes)
+
+![Evidência do chat do NotebookLM — Camada 6 com citações](assets/evidencia-chat-camada-6.png)
+
+### Camada 7 — Aplicação (prompt + resposta com citações clicáveis)
+
+![Evidência do chat do NotebookLM — Camada 7 com citações](assets/evidencia-chat-camada-7.png)
+
+---
+
 ## 📁 Estrutura do Repositório
 
 ```text
@@ -198,7 +212,9 @@ Na engenharia de Redstone, essa camada equivale aos **mecanismos** e interfaces 
 │   ├── 04-camada-transporte.png
 │   ├── 05-camada-sessao.png
 │   ├── 06-camada-apresentacao.png
-│   └── 07-camada-aplicacao.png
+│   ├── 07-camada-aplicacao.png
+│   ├── evidencia-chat-camada-6.png
+│   └── evidencia-chat-camada-7.png
 ├── docs/
 │   └── respostas-notebooklm.pdf
 └── README.md
