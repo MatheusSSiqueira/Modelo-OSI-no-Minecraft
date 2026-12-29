@@ -14,7 +14,7 @@
 
 ---
 
-## 📚 Fontes Utilizadas (e por que confio nelas)
+## 📚 Fontes Utilizadas
 
 As fontes foram selecionadas em **múltiplos formatos** (norma internacional em PDF, artigos técnicos oficiais, documentação técnica em wiki e vídeos educacionais em português e inglês) para garantir rigor técnico tanto no Modelo OSI quanto nas mecânicas de Redstone:
 
